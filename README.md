@@ -40,9 +40,13 @@ Results-driven Python Developer with expertise in designing secure, highly concu
 
 **Python Developer @ ABM** *(03/2026 - Current)*
 
--   Engineered highly concurrent automated solvers for Cloudflare Turnstile and Challenge using Python, Playwright, and FastAPI.
--   Developed an intelligent reCAPTCHA solving engine by integrating Vision AI models with Playwright.
--   Deployed scalable solver REST APIs to Hetzner servers, serving as the core backend engine for the  CaptchaAI platform.​
+-  Deployed and operated containerized FastAPI inference APIs and RabbitMQ-backed solver microservices across 50+ Hetzner CPU/GPU Linux servers using Docker Compose, GHCR, Hetzner S3, and monitoring/Redis sidecars, powering the core backend of CaptchaAI SaaS.
+-  Engineered a high-throughput Python (asyncio) hCaptcha solver using Vision-Language Models (VLMs) and human-like browser trajectory modeling, alongside a custom HTML5/JS data annotation tool and VLM evaluation harness to curate datasets and optimize prompt engineering and accuracy.
+-  Trained and tuned a YOLO (YOLO26s-seg) instance segmentation model for reCAPTCHA v2 4×4 challenges using class-weighted loss, cosine LR scheduling, and augmentation tuning (92% precision), then exported to TensorRT (CUDA) for a ~2× GPU inference speedup, sustaining thousands of concurrent requests in production.
+-  Built and published Playwright browser automation features (CAPTCHA detection, parameter extraction, and token/cookie injection) to the official CaptchaAI Python SDK (v2.0 on PyPI).
+-  Architected and published the official CaptchaAI MCP Server (FastMCP, PyPI) exposing token-mode and optional Playwright browser CAPTCHA-solving tools to AI coding agents over the Model Context Protocol (MCP).
+-  Upgraded CaptchaAI API Docs (Docusaurus, React, MDX, OpenAPI/Redoc), shipping multi-language SDK guides and a one-click Copy as Markdown workflow to make API documentation directly consumable by AI coding agents.
+
 
 ---
 
