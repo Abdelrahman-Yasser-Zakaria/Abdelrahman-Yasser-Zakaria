@@ -13,7 +13,7 @@
 ---
 
 ### 🚀 Professional Summary
-Results-driven Python Developer with expertise in designing secure, highly concurrent backend architectures and automated solvers. Skilled in integrating Vision models and modern frameworks such as Django, FastAPI, and Node.js to deliver robust services, optimize database performance, and deploy scalable cloud infrastructure.
+Results-driven Python Developer with expertise in designing secure, highly concurrent backend architectures and automated solvers. Skilled in developing and integrating Vision models and modern frameworks such as Django, FastAPI, React, and Playwright to deliver robust services, optimize database performance, and deploy scalable cloud infrastructure.
 
 ---
 
